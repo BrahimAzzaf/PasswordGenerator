@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Karla", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1C1C1C;
+
+}
+
+.container {
+    width: 550px;
+    max-height: 100vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #4ADF86 #1F2937;
+    margin: 0 auto;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #1F2937;
+    color: #FFFFFF;
+    text-align: start;
+
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+#password-type {
+    color: #4ADF86;
+}
+
+p {
+    color: #A0AEC0;
+    font-size: 16px;
+}
+
+.button-field {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3px;
+    margin-bottom: 20px;
+
+    padding: 20px 0;
+    border-bottom: #2F3E53 2px solid;
+}
+
+button {
+    margin: 20px 0 0 0;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #4ADF86;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3AC76D;
+}
+
+.output-field {
+    margin-top: 30px;
+    padding-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+#passwordOne,
+#passwordTwo {
+    font-size: 18px;
+    color: #4ADF86;
+    background-color: #273549;
+    outline: none;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    width: 211px;
+    height: auto;
+    word-wrap: break-word;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#passwordOne:hover,
+#passwordTwo:hover {
+    background-color: #324158;
+}
+
+.copy-message {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #4ADF86;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    animation: fadeInOut 2s ease-in-out;
+    z-index: 1000;
+}
+
+@keyframes fadeInOut {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    15% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    85% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+label {
+    font-size: 16px;
+    color: #A0AEC0;
+}
+
+#length {
+    padding: 5px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background-color: #273549;
+    color: #cdd2d8;
+}
+
+#includeNumbers {
+    margin-left: 10px;
+    transform: scale(1.2);
+    transition: transform 0.2s;
+}
